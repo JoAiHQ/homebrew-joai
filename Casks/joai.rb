@@ -1,13 +1,13 @@
 cask "joai" do
-  version "0.124.0"
+  version "0.124.1"
 
   on_arm do
-    sha256 "c1bb275572ccad1f0a64171c5d170086c0f26241457dc6fe50eacf7a30cca5c8"
+    sha256 "8c287fbe04f00a35be2cb8780dee60dbfa0abb15570213d91aefc533829a6f1d"
     url "https://github.com/JoAiHQ/homebrew-joai/releases/download/v#{version}/JoAi_aarch64.app.tar.gz"
   end
 
   on_intel do
-    sha256 "64fb4a57305c74e0b64490aa21d22888f0ec94d11737250021854cfec0e44cdb"
+    sha256 "3e7a741fb051a82299e1da2d413349c59a602ff7e0e2f9e2019b96478b662fae"
     url "https://github.com/JoAiHQ/homebrew-joai/releases/download/v#{version}/JoAi_x64.app.tar.gz"
   end
 
